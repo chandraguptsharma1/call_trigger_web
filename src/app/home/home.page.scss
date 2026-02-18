@@ -350,3 +350,21 @@ ion-button {
   font-size: 15px;
   padding: 6px 0;
 }
+
+.center-panel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* page ke center me lane ke liye */
+}
+
+.center-grid {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.form-box {
+  width: min(420px, 90%);
+}

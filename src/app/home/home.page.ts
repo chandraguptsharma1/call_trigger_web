@@ -154,14 +154,11 @@ export class HomePage implements OnInit {
     this.setUiMsg("Initiating call…", "info");
 
     try {
-      const url = "https://call-trigger-service.onrender.com/start-call";
+      const url = "https://calling-retra-api.onrender.com/api/test-call";
 
       const payload = {
-        mobileNumber: this.mobileNumber.trim(),
-        agentName: this.agentName,
-        customerName: this.customerName,
-        amount: String(this.dueAmount ?? ""),
-        dueDate: this.dueDate ?? "",
+        from: this.mobileNumber.trim(),
+
       };
 
       const res = await fetch(url, {
